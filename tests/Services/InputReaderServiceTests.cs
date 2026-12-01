@@ -89,7 +89,7 @@ public class InputReaderServiceTests
             : null;
         try
         {
-            var dayFolder = Path.Combine(inputFolder, "Day03");
+            var dayFolder = Path.Combine(inputFolder, "day03");
             Directory.CreateDirectory(dayFolder);
             File.WriteAllText(Path.Combine(dayFolder, "sample.txt"), "configured input");
             File.WriteAllText(configurationFile, inputFolder);
@@ -147,7 +147,7 @@ public class InputReaderServiceTests
         var inputFolder = CreateTemporaryFolder();
         try
         {
-            var dayFolder = Path.Combine(inputFolder, "Day03");
+            var dayFolder = Path.Combine(inputFolder, "day03");
             Directory.CreateDirectory(dayFolder);
             File.WriteAllText(Path.Combine(dayFolder, "sample.txt"), string.Join(Environment.NewLine, "first", "second"));
 
@@ -170,7 +170,7 @@ public class InputReaderServiceTests
             var service = new InputReaderService(inputFolder);
 
             Assert.Empty(service.ReadLines(7, "input"));
-            Assert.True(File.Exists(Path.Combine(inputFolder, "Day07", "input.txt")));
+            Assert.True(File.Exists(Path.Combine(inputFolder, "day07", "input.txt")));
         }
         finally
         {
@@ -184,7 +184,7 @@ public class InputReaderServiceTests
         var inputFolder = CreateTemporaryFolder();
         try
         {
-            var dayFolder = Path.Combine(inputFolder, "Day03");
+            var dayFolder = Path.Combine(inputFolder, "day03");
             Directory.CreateDirectory(dayFolder);
             File.WriteAllText(Path.Combine(dayFolder, "sample.txt"), string.Join(Environment.NewLine, "first", "second"));
             var service = new InputReaderService(inputFolder);
