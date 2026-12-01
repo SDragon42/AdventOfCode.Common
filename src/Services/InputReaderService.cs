@@ -80,7 +80,7 @@ namespace AdventOfCode.Common.Services
         private string BuildDataFilePath(int day, string name)
         {
             var filename = Path.Combine(_inputFolderPath,
-                                        $"Day{day:00}",
+                                        $"day{day:00}",
                                         $"{name}.txt");
             return filename;
         }
